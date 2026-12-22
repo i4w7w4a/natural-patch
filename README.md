@@ -5,6 +5,7 @@ Natural Patch — совместное рабочее пространство �
 
 ## Навигация
 
+- [Опорный план — Issue #1 «Наш общий план»](https://github.com/i4w7w4a/natural-patch/issues/1)
 - [Видение проекта](docs/vision.md)
 - [Дорожная карта](docs/roadmap.md)
 - [Принятые решения](docs/decisions/README.md)
