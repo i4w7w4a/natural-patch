@@ -1,0 +1,63 @@
+name: Новая тема / обсуждение
+description: Идея, вопрос, исследование или решение, которое нужно обсудить.
+title: "[Тема] "
+labels:
+  - "type: discussion"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub автоматически присвоит теме номер. Используйте этот номер в
+        дальнейших ссылках и не добавляйте номер в заголовок вручную.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Направление
+      description: Выберите основной дом темы.
+      options:
+        - Общее развитие проекта
+        - Айдентика и голос проекта
+        - Социальные сети
+        - Книга
+        - Сайт
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Тип темы
+      options:
+        - Идея
+        - Вопрос
+        - Исследование
+        - Решение
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Контекст
+      description: Что уже известно и почему тема появилась сейчас?
+      placeholder: Опишите отправную точку.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Вопрос или идея
+      description: Что именно нужно обсудить?
+      placeholder: Сформулируйте тему одним-двумя предложениями.
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Материалы и ссылки
+      description: Ссылки, заметки или файлы, которые помогут обсуждению.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Желаемый итог
+      description: К какому решению, следующему шагу или результату хотим прийти?
+    validations:
+      required: true

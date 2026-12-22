@@ -1,0 +1,42 @@
+name: Практическая задача
+description: Отдельная работа с понятным результатом.
+title: "[Задача] "
+labels:
+  - "type: task"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        После создания GitHub присвоит задаче номер. Ссылайтесь на него в
+        ветках, Pull Request и связанных документах.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Направление
+      options:
+        - Общее развитие проекта
+        - Айдентика и голос проекта
+        - Социальные сети
+        - Книга
+        - Сайт
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Ожидаемый результат
+      placeholder: Что должно быть готово по завершении?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Критерий готовности
+      placeholder: По каким признакам задача считается выполненной?
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Материалы и зависимости
+      placeholder: Ссылки, связанные Issues, файлы или важные ограничения.
