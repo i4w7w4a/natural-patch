@@ -2,7 +2,7 @@ name: Практическая задача
 description: Отдельная работа с понятным результатом.
 title: "[Задача] "
 labels:
-  - "type: task"
+  - "тип: задача"
 body:
   - type: markdown
     attributes:

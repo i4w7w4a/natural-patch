@@ -2,7 +2,7 @@ name: Новая тема / обсуждение
 description: Идея, вопрос, исследование или решение, которое нужно обсудить.
 title: "[Тема] "
 labels:
-  - "type: discussion"
+  - "тип: обсуждение"
 body:
   - type: markdown
     attributes:
